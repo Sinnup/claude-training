@@ -1,0 +1,34 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e5]:
+      - heading "React Component Generator" [level=1] [ref=f3e7]
+      - generic [ref=f3e9]:
+        - generic [ref=f3e52]:
+          - generic [ref=f3e53]:
+            - generic [ref=f3e56]: Create a pricing card component with three tiers
+            - img [ref=f3e59]
+          - generic [ref=f3e62]:
+            - img [ref=f3e65]
+            - generic [ref=f3e70]:
+              - paragraph [ref=f3e72]: I'll create a pricing card component with three tiers.
+              - generic [ref=f3e75]: Creating /App.jsx
+              - separator [ref=f3e76]
+              - generic [ref=f3e77]:
+                - img [ref=f3e78]
+                - generic [ref=f3e80]: Generating...
+        - generic [ref=f3e19]:
+          - textbox "Describe the React component you want to create..." [disabled] [ref=f3e20]
+          - button [disabled] [ref=f3e21]:
+            - img [ref=f3e22]
+    - separator [ref=f3e25]
+    - generic [ref=f3e27]:
+      - generic [ref=f3e28]:
+        - tablist [ref=f3e30]:
+          - tab "Preview" [selected] [ref=f3e31]
+          - tab "Code" [ref=f3e32]
+        - generic [ref=f3e33]:
+          - button "Sign In" [ref=f3e34]
+          - button "Sign Up" [ref=f3e35]
+      - iframe [ref=f3e81]:
+        
+  - alert [ref=f3e46]

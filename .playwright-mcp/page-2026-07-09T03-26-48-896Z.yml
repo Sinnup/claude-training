@@ -1,0 +1,94 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: Create a user profile card with avatar, name, bio, and social links
+            - img [ref=e60]
+          - generic [ref=e83]:
+            - img [ref=e86]
+            - generic [ref=e91]:
+              - paragraph [ref=e93]: I'll create a user profile card component with avatar, name, bio, and social links.
+              - generic [ref=e96]: Creating /App.jsx
+              - separator [ref=e97]
+              - generic [ref=e100]: Creating /components/ProfileCard.jsx
+              - separator [ref=e101]
+              - generic [ref=e102]:
+                - paragraph [ref=e103]: "Here's your user profile card with:"
+                - list [ref=e104]:
+                  - listitem [ref=e105]:
+                    - strong [ref=e106]: Avatar
+                    - text: – circular image with a subtle border
+                  - listitem [ref=e107]:
+                    - strong [ref=e108]: Name
+                    - text: – bold heading
+                  - listitem [ref=e109]:
+                    - strong [ref=e110]: Bio
+                    - text: – short description in muted text
+                  - listitem [ref=e111]:
+                    - strong [ref=e112]: Social links
+                    - text: – Twitter, GitHub, and LinkedIn icons with hover color transitions
+                - paragraph [ref=e113]: All styled with Tailwind CSS and fully responsive.
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [ref=e31]
+          - tab "Code" [active] [selected] [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e114]:
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122] [cursor=pointer]:
+              - img [ref=e123]
+              - img [ref=e125]
+              - generic [ref=e127]: components
+            - generic [ref=e130] [cursor=pointer]:
+              - img [ref=e131]
+              - generic [ref=e136]: ProfileCard.jsx
+          - generic [ref=e138] [cursor=pointer]:
+            - img [ref=e139]
+            - generic [ref=e144]: App.jsx
+        - separator [ref=e145]
+        - code [ref=e150]:
+          - generic [ref=e151]:
+            - generic [ref=e153]:
+              - generic [ref=e156]: "1"
+              - generic [ref=e158]: "2"
+              - generic [ref=e159]:
+                - generic [ref=e160] [cursor=pointer]: 
+                - generic [ref=e161]: "3"
+              - generic [ref=e162]:
+                - generic [ref=e163] [cursor=pointer]: 
+                - generic [ref=e164]: "4"
+              - generic [ref=e165]:
+                - generic [ref=e166] [cursor=pointer]: 
+                - generic [ref=e167]: "5"
+              - generic [ref=e170]: "6"
+              - generic [ref=e172]: "7"
+              - generic [ref=e174]: "8"
+              - generic [ref=e176]: "9"
+              - generic [ref=e178]: "10"
+            - generic [ref=e203]:
+              - generic [ref=e205]: import ProfileCard from '@/components/ProfileCard';
+              - generic [ref=e208]: "export default function App() {"
+              - generic [ref=e210]: return (
+              - generic [ref=e212]: <div className="min-h-screen bg-gray-100 flex
+              - generic [ref=e214]: items-center justify-center p-4">
+              - generic [ref=e216]: <ProfileCard />
+              - generic [ref=e218]: </div>
+              - generic [ref=e220]: );
+              - generic [ref=e222]: "}"
+            - textbox "Editor content" [ref=e225]
+  - alert [ref=e47]
+  - generic [ref=e226]:
+    - alert
+    - alert

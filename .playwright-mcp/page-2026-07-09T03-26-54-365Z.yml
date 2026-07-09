@@ -1,0 +1,152 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: Create a user profile card with avatar, name, bio, and social links
+            - img [ref=e60]
+          - generic [ref=e83]:
+            - img [ref=e86]
+            - generic [ref=e91]:
+              - paragraph [ref=e93]: I'll create a user profile card component with avatar, name, bio, and social links.
+              - generic [ref=e96]: Creating /App.jsx
+              - separator [ref=e97]
+              - generic [ref=e100]: Creating /components/ProfileCard.jsx
+              - separator [ref=e101]
+              - generic [ref=e102]:
+                - paragraph [ref=e103]: "Here's your user profile card with:"
+                - list [ref=e104]:
+                  - listitem [ref=e105]:
+                    - strong [ref=e106]: Avatar
+                    - text: – circular image with a subtle border
+                  - listitem [ref=e107]:
+                    - strong [ref=e108]: Name
+                    - text: – bold heading
+                  - listitem [ref=e109]:
+                    - strong [ref=e110]: Bio
+                    - text: – short description in muted text
+                  - listitem [ref=e111]:
+                    - strong [ref=e112]: Social links
+                    - text: – Twitter, GitHub, and LinkedIn icons with hover color transitions
+                - paragraph [ref=e113]: All styled with Tailwind CSS and fully responsive.
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [ref=e31]
+          - tab "Code" [selected] [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e114]:
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122] [cursor=pointer]:
+              - img [ref=e123]
+              - img [ref=e125]
+              - generic [ref=e127]: components
+            - generic [ref=e130] [cursor=pointer]:
+              - img [ref=e131]
+              - generic [ref=e136]: ProfileCard.jsx
+          - generic [ref=e138] [cursor=pointer]:
+            - img [ref=e139]
+            - generic [ref=e144]: App.jsx
+        - separator [ref=e145]
+        - code [ref=e150]:
+          - generic [ref=e151]:
+            - generic [ref=e153]:
+              - generic [ref=e227]:
+                - generic [ref=e228] [cursor=pointer]: 
+                - generic [ref=e229]: "1"
+              - generic [ref=e230]:
+                - generic [ref=e231] [cursor=pointer]: 
+                - generic [ref=e232]: "2"
+              - generic [ref=e233]:
+                - generic [ref=e234] [cursor=pointer]: 
+                - generic [ref=e235]: "3"
+              - generic [ref=e237]: "4"
+              - generic [ref=e238]:
+                - generic [ref=e239] [cursor=pointer]: 
+                - generic [ref=e240]: "5"
+              - generic [ref=e170]: "6"
+              - generic [ref=e172]: "7"
+              - generic [ref=e174]: "8"
+              - generic [ref=e244]: "9"
+              - generic [ref=e246]: "10"
+              - generic [ref=e248]: "11"
+              - generic [ref=e250]: "12"
+              - generic [ref=e253]: "13"
+              - generic [ref=e255]: "14"
+              - generic [ref=e256]:
+                - generic [ref=e257] [cursor=pointer]: 
+                - generic [ref=e258]: "15"
+              - generic [ref=e261]: "16"
+              - generic [ref=e264]: "17"
+              - generic [ref=e267]: "18"
+              - generic [ref=e269]: "19"
+              - generic [ref=e271]: "20"
+              - generic [ref=e272]:
+                - generic [ref=e273] [cursor=pointer]: 
+                - generic [ref=e274]: "21"
+              - generic [ref=e275]:
+                - generic [ref=e276] [cursor=pointer]: 
+                - generic [ref=e277]: "22"
+              - generic [ref=e279]: "23"
+              - generic [ref=e281]: "24"
+              - generic [ref=e283]: "25"
+              - generic [ref=e285]: "26"
+              - generic [ref=e288]: "27"
+              - generic [ref=e289]:
+                - generic [ref=e290] [cursor=pointer]: 
+                - generic [ref=e291]: "28"
+              - generic [ref=e292]:
+                - generic [ref=e293] [cursor=pointer]: 
+                - generic [ref=e294]: "29"
+              - generic [ref=e297]: "30"
+            - generic [ref=e203]:
+              - generic [ref=e473]: "export default function ProfileCard() {"
+              - generic [ref=e475]: return (
+              - generic [ref=e477]: <div className="bg-white rounded-2xl shadow-lg
+              - generic [ref=e479]: "{/* Avatar */}"
+              - generic [ref=e481]: <img
+              - generic [ref=e483]: className="w-24 h-24 rounded-full mx-auto
+              - generic [ref=e485]: src="https://i.pravatar.cc/150?img=32"
+              - generic [ref=e487]: alt="User avatar"
+              - generic [ref=e489]: p-8 max-w-sm w-full text-center">
+              - generic [ref=e491]: mb-4 object-cover border-4 border-indigo-100"
+              - generic [ref=e493]: />
+              - generic [ref=e496]: "{/* Name */}"
+              - generic [ref=e498]: <h2 className="text-2xl font-bold
+              - generic [ref=e500]: text-gray-800">Alex Morgan</h2>
+              - generic [ref=e503]: "{/* Bio */}"
+              - generic [ref=e505]: <p className="text-gray-500 mt-2 text-sm
+              - generic [ref=e507]: leading-relaxed">
+              - generic [ref=e509]: Full-stack developer passionate about
+              - generic [ref=e511]: building beautiful, accessible web
+              - generic [ref=e513]: experiences. Loves React, Tailwind CSS, and
+              - generic [ref=e515]: open source.
+              - generic [ref=e517]: </p>
+              - generic [ref=e520]: "{/* Social Links */}"
+              - generic [ref=e522]: <div className="flex justify-center gap-4 mt-6">
+              - generic [ref=e524]: <a
+              - generic [ref=e526]: href="https://twitter.com"
+              - generic [ref=e528]: target="_blank"
+              - generic [ref=e530]: rel="noopener noreferrer"
+              - generic [ref=e532]: className="text-gray-400
+              - generic [ref=e534]: hover:text-blue-500 transition-colors"
+              - generic [ref=e536]: aria-label="Twitter"
+              - generic [ref=e538]: ">"
+              - generic [ref=e540]: <svg className="w-6 h-6"
+              - generic [ref=e542]: fill="currentColor" viewBox="0 0 24 24">
+              - generic [ref=e544]: <path d="M8.29 20.251c7.547 0 11.675-6.
+            - textbox "Editor content" [ref=e225]: "</div> ); }"
+  - alert [ref=e47]
+  - generic [ref=e226]:
+    - alert
+    - alert
